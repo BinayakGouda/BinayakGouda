@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Binayak Gouda  <br>A passionate Java Full Stack Developer from India.<br><br>I specialize in building full-stack web applications using Java, Spring Boot, React, and MySQL.  <br>Currently, I am focused on improving my backend development skills and working on scalable applications.<br><br>🔹 Strong knowledge of Core Java, OOP, SQL, and REST APIs  <br>🔹 Learning Advanced Java, Spring Boot, Hibernate, and DSA  <br>🔹 Interested in Microservices and System Design  <br>🔹 Love solving coding challenges and building real-world applications  <br><br>Always eager to learn new technologies and collaborate on exciting projects.
+Hi 👋, I'm Binayak Gouda  <br>A passionate Java Full Stack Developer<br><br>I specialize in building full-stack web applications using Java, Spring Boot, React, and MySQL.  <br>Currently, I am focused on improving my backend development skills and working on scalable applications.<br><br>🔹 Strong knowledge of Core Java, OOP, SQL, and REST APIs  <br>🔹 Learning Advanced Java, Spring Boot, Hibernate, and DSA  <br>🔹 Interested in Microservices and System Design  <br>🔹 Love solving coding challenges and building real-world applications  <br><br>Always eager to learn new technologies and collaborate on exciting projects.
 
 
 ## 🌐 Socials:
